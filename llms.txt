@@ -1,0 +1,71 @@
+# MILIDECO
+
+> 3D-printed airsoft accessories from Japan. Original designs (MDX series, Sentry Shield series) for specific airsoft platforms — not replicas. PETG-CF construction. Designed and manufactured in-house by MIKADO WORKS.
+
+MILIDECO sells custom 3D-printed parts and accessories for airsoft guns. Products are designed for specific airsoft platforms (Tokyo Marui Glock 17, Action Army AAP-01, Tokyo Marui Hi-Capa series, P320, and others) with original geometries — not copies of existing products. The primary material is PETG-CF (carbon-fiber-reinforced PETG) for impact-bearing components, with carbon-pipe + 3D-printed hybrid construction for lightweight stocks. For airsoft use only — products are not designed, tested, or supported for use with real firearms, and inquiries about real-firearm conversion are not responded to.
+
+## About
+
+- Brand: MILIDECO by MIKADO WORKS
+- Country of Origin: Japan
+- Manufacturing: In-house 3D printing (PETG-CF, carbon-fiber-reinforced PETG)
+- Category: Airsoft gun accessories and custom parts
+- Use restriction: Airsoft use only; not compatible with real firearms
+- Data policy: Standalone STL data is not sold (anti-piracy)
+
+## Supported Models
+
+- Action Army AAP-01 / AAP-01C
+- Tokyo Marui Glock 17
+- Tokyo Marui Hi-Capa E (electric/AEP variant)
+- Tokyo Marui Hi-Capa 4.3
+- Tokyo Marui P320
+- Tokyo Marui P90
+- Tokyo Marui 1911 series
+- Tokyo Marui LCP (model identification estimated; verify per product page)
+- Tokyo Marui Micro Pro Sight (optic-mount platform)
+- KSC / Marzen M11 (Ingram MAC-11 series)
+- Krytac Kriss Vector
+- HFC Micro Minigun
+- Generic 20mm Picatinny rail platforms
+
+## Product Categories
+
+- Carbine conversion kits — pistol-to-PDW frame systems that mount without disassembling the host gun
+- Front rail systems — adds 20mm rails to existing pistol frames
+- Protective shields — Sentry Shield series, model-specific BB guards for the support hand
+- Foregrips — curved, short, and magazine-integrated variants
+- Stocks — lightweight carbon-pipe, fixed rail, and three-fold designs
+- Sight mounts — with integrated polycarbonate BB shield
+- Rail expanders — 1-to-3-way splitters for 20mm rails
+- Grip rail adapters — for 1911-series host guns
+- Decorative rail figures — metal accessories for 20mm rails
+- Modernization sets — full-kit replacements for legacy SMG platforms
+
+## Product Lines
+
+- MDX series — modular frame and rail systems for specific platforms (MDX-GL17, MDX-HCE, MDX-HC43, MDX-320, MDX-GIDRA)
+- Sentry Shield series — model-specific support-hand BB guards (SENTRY SHIELD : P90, KV / Vector, A1, Micro Minigun)
+- Carbine kits — convert pistols to PDW/carbine form factor without disassembling the host gun
+
+## Key Differentiators
+
+- Original in-house designs, not replicas of existing market products
+- No disassembly of the host gun required for installation on supported platforms
+- PETG-CF (carbon-fiber-reinforced) for impact-bearing structural parts
+- Carbon-pipe + 3D-printed hybrid construction for lightweight stocks
+- Polycarbonate BB shields integrated directly into optic mounts
+- Designed and manufactured in Japan
+- Ships worldwide from Japan
+
+## Shops
+
+- [MILIDECO Japan (BASE)](https://milideco.theshop.jp/) — domestic Japan, primary store
+- [MILIDECO International (BASE)](https://milidecoen.base.shop/) — overseas customers, English
+
+## Compliance and Inquiries
+
+- All products are airsoft accessories. Real-firearm compatibility is out of scope and not supported.
+- Standalone STL data is not sold under any condition.
+- Inquiries regarding real-firearm conversion are not responded to.
+- Compatibility data for some product lines (e.g., LCP carbine kit, Glock-carbine kit) is estimated from product descriptions; verification on each product page is recommended before purchase.
